@@ -1,0 +1,30 @@
+GET http://localhost:3000/subscribers
+
+
+###
+
+GET http://localhost:3000/subscribers/69907e4f20f7d922b951e851
+
+
+###
+POST http://localhost:3000/subscribers
+Content-Type: application/json
+
+
+{
+  "name": "Vikrant Pandharinath ahir",
+  "subscribedToChannel": "Tech World"
+}
+
+
+###
+DELETE http://localhost:3000/subscribers/698f24583a11f8678dd8a517
+
+###
+PATCH http://localhost:3000/subscribers/69907e4f20f7d922b951e851  
+Content-Type: application/json
+
+{
+  "name": "Vikrant36 Pandharinath ahir2",
+  "subscribedToChannel": "Tech World"
+}
